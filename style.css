@@ -8,7 +8,8 @@
 body{
     font-family: "Montserrat", sans-serif; 
     background-color: rgb(210, 227, 242);
-} 
+}
+
 .headerPrincipal{
     display: flex;
     background-color: rgb(41, 5, 140);
@@ -89,10 +90,10 @@ section p{
     background-color: rgb(12, 148, 3);
 }
 .java{
-    background-color: red;
+    background-color: rgb(208, 2, 2);
 }
 .git{
-    background-color: blueviolet;
+    background-color: rgb(97, 18, 170);
 }
 
 .secaoProjetos{
@@ -103,18 +104,14 @@ section p{
     align-items: center;
     gap: 20px;
 }
-.secaoProjetos h2{
-    align-self: center;
-    text-align: center;
-    justify-content: center;
-}
 .grupoProjetos{
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(2, minmax(250px, 1fr));
     max-width: 1400px;
     margin: 0 auto;
     padding: 0 16px;
     gap: 35px;
+    padding-bottom: 50px ;
 
 }
 @media (max-width:800px){
@@ -130,7 +127,7 @@ section p{
     padding-bottom: 20px; 
     border-radius: 30px; 
     overflow: hidden;
-    padding: 0px;
+    
     max-width: 600px;
     min-height: 250px;
     flex-direction: column;
@@ -142,10 +139,37 @@ section p{
 }
 .grupoProjetos article header {
     padding: 10px 16px;
-    border-bottom: 1px solid #000;
+    border-bottom: 1px solid #777;
     text-align: center;
     background: rgb(106, 149, 252);
 }
-.grupoProjetos article main{
+.grupoProjetos article main {
+    display: flex;
+    flex-direction: column;
     padding: 20px;
+    flex: 1;
+    align-content: flex-end;
+}
+.grupoProjetos article main div{
+    margin-top: auto;
+}
+.grupoProjetos article main p {
+    margin-bottom: 20px;
+}
+
+
+.secaoContato{
+    background-color: rgb(189, 212, 240);
+    margin: 20px;
+    border-radius: 35px;
+    box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    padding: 2rem;
+    padding-left: 50px;
+    gap: 20px;
+    flex-direction: column;
+    
+}
+.secaoContato ul{
+    font-size: 1.25rem;
 }
