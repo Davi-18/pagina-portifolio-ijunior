@@ -8,53 +8,65 @@
     
 </head>
 <body>
-    <header>
+    <header class="headerPrincipal">
         <img src="assets/fotoPerfil.png" alt="Pequena foto do rosto de Davi">
         <h1>Davi Alves Silva</h1>
         
     </header>
     <main>
-        <section class="sobre">
+        <section class="secaoPadrao">
             <h2>Sobre mim</h2>
             <p>
-                Técnico em mecatrônica pelo IFMG, atualmente sou estudante do tronco de Computação na UFMG.
+                &emsp;Técnico em mecatrônica pelo IFMG, atualmente sou estudante do tronco de Computação na UFMG.
                 Tenho forte interesse em diversas subáreas da Computação, como, segurança, sistemas e o que no momento busco expericia,
                 o Desnvolvimento Web. Para tal fim, participo do Programa Treinee da Ijunior, em que procuro desenvoler ainda mais 
                 ambas "soft skills" e "hard skils".
             </p>
 
+        </section>
+        <section class="secaoPadrao">
             <h2>Algumas de minhas Habilidades</h2>
-            <p>Sendo iniciante não possuo ainda habilidades avançadas porém tenho conhecimentos básicos em diversas tecnlogias como: </p>
-            <div>
-                <span>Typescript</span>
-                <span>Java</span>
-                <span>Python</span>
-                <span>C</span>
-                <span>SQL</span>
-                <span>Git</span>
-                <span>Linux</span>
-                <span>HTML</span>
-                <span>CSS</span>
+            <p>&emsp;Sendo iniciante não possuo ainda habilidades avançadas porém tenho conhecimentos básicos em diversas tecnlogias como: </p>
+            <div class="tags">
+                <span class="typescript">Typescript</span>
+                <span class="java">Java</span>
+                <span class="python">Python</span>
+                <span class="c">C</span>
+                <span class="sql">SQL</span>
+                <span class="git">Git</span>
+                <span class="linux">Linux</span>
+                <span class="html">HTML</span>
+                <span class="css">CSS</span>
             </div>
+
         </section>
 
-        <section>
+        <section class="secaoProjetos">
             <h2>Alguns Projetos</h2>
 
-            <article>
-                <h3>Sistema Simplificado de Batalhas Pokemon</h3>
-                <p>Em linguagem C, é realizado uma simulação de batalha tendo com base um input textual com os dados dos pokemons de cada treinador
-                    e que gera um output dos resultados de cada 1v1 e com o treinador vencedor. 
-                </p>
-            </article>
-
-            <article>
-                <h3>API de operações CRUD de sistema acadêmico</h3>
-                <p>Usando Spring boot em Java, implementa uma API rest básica que permite realizar operações CRUD (criar, ler, atualizar e deletar )
-                    nas entidades de: aluno, curso e livro. Além disso há entre eles relações de posse muitos pra um entre livros e alunos, 
-                    e muitos pra muitos com alunos e cursos.
-                </p>
-            </article>
+            <div class="grupoProjetos">
+                <article>
+                    <header>
+                        <h3>Sistema Simplificado de Batalhas Pokemon</h3>
+                    </header>
+                    <main>
+                        <p>Em linguagem C, é realizado uma simulação de batalha tendo com base um input textual com os dados dos pokemons de cada treinador
+                            e que gera um output dos resultados de cada 1v1 e com o treinador vencedor.
+                        </p>
+                    </main>
+                </article>
+                <article>
+                    <header>
+                        <h3>API de operações CRUD de sistema acadêmico</h3>
+                    </header>
+                    <main>
+                        <p>Usando Spring boot em Java, implementa uma API rest básica que permite realizar operações CRUD (criar, ler, atualizar e deletar )
+                            nas entidades de: aluno, curso e livro. Além disso há entre eles relações de posse muitos pra um entre livros e alunos,
+                            e muitos pra muitos com alunos e cursos.
+                        </p>
+                    </main>
+                </article>
+            </div>
 
         </section>
         <section>

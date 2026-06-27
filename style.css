@@ -9,21 +9,22 @@ body{
     font-family: "Montserrat", sans-serif; 
     background-color: rgb(210, 227, 242);
 } 
-header{
+.headerPrincipal{
     display: flex;
     background-color: rgb(41, 5, 140);
     padding: 2rem;
     gap: 1rem;
-    
-    
+    margin: 10px;
+    border-radius: 25px;
 }
-header h1{
+
+.headerPrincipal h1{
     justify-self: center;
     align-self: center;
     color:aliceblue;
     font-size: 4rem;
 }
-header img{
+.headerPrincipal img{
     width: auto;
     height: auto;
     border-radius: 12px;
@@ -34,9 +35,117 @@ section h2{
 }
 section p{
     font-size: 1.25rem;
+    text-align: justify;
 }
-.sobre{
+.secaoPadrao{
+    background-color: rgb(189, 212, 240);
+    margin: 20px;
+    border-radius: 35px;
+    box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.2);
     display: flex;
     padding: 2rem;
+    gap: 20px;
     flex-flow: column wrap;
+}
+.tags{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 35px;
+}
+.tags span{
+    display: flex;
+    box-sizing: border-box;
+    flex-basis: 20%;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+    font-size: 1rem;
+    max-width: 100px;
+    min-height: 2.5rem;
+    max-height: 3rem;
+    color:rgb(236, 244, 251);
+}
+.linux{
+    background-color: black;
+}
+.python{
+    background-color: rgb(195, 187, 43);
+}
+.typescript{
+    background-color: rgb(17, 51, 189);
+}
+.sql{
+    background-color: rgb(185, 91, 9);
+}
+.c{
+    background-color: rgb(60, 60, 60);
+}
+.html{
+    background-color: orange;
+}
+.css{
+    background-color: rgb(12, 148, 3);
+}
+.java{
+    background-color: red;
+}
+.git{
+    background-color: blueviolet;
+}
+
+.secaoProjetos{
+    display: flex;
+    flex-flow: column wrap;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.secaoProjetos h2{
+    align-self: center;
+    text-align: center;
+    justify-content: center;
+}
+.grupoProjetos{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 16px;
+    gap: 35px;
+
+}
+@media (max-width:800px){
+    .grupoProjetos{
+        grid-template-columns: 1fr;
+    }
+}
+
+.grupoProjetos article{
+    background-color: rgb(189, 212, 240);
+    display: flex;
+    box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.2);
+    padding-bottom: 20px; 
+    border-radius: 30px; 
+    overflow: hidden;
+    padding: 0px;
+    max-width: 600px;
+    min-height: 250px;
+    flex-direction: column;
+    transition: all 0.3s ease;
+}
+.grupoProjetos article:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+.grupoProjetos article header {
+    padding: 10px 16px;
+    border-bottom: 1px solid #000;
+    text-align: center;
+    background: rgb(106, 149, 252);
+}
+.grupoProjetos article main{
+    padding: 20px;
 }
